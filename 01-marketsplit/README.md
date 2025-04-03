@@ -1,4 +1,4 @@
-# Market Split / Multi-Dimensional Subset Sum
+# Market Split Problem (or Multi-Dimensional Subset Sum Problem)
 
 ## Problem Description
 

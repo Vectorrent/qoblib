@@ -1,4 +1,4 @@
-# Steiner Tree Packing problem in Graphs
+# Steiner Tree Packing Problem
 
 ## Problem Description
 
@@ -13,8 +13,8 @@ tree in the packing must use disjoing nodes).
 
 ## References
 
-In the info directory, we provide the following:
+In the info directory, we provide the following reference:
 
-Nam-Dung Hoang, Thorsten Koch. Steiner Tree Packing Revisited. ZIB
+[Nam-Dung Hoang, Thorsten Koch. Steiner Tree Packing Revisited. ZIB
 Report 12-12. Published in: Mathematical Methods of Operations
-Research, 76:95-123, 2012.
+Research, 76:95-123, 2012.](https://link.springer.com/article/10.1007/s00186-012-0391-8)
