@@ -1,8 +1,8 @@
-# Stable Set Problem / Maximum Independent Set Problem
+# Maximum Independent Set Problem (or Maximum Stable Set Problem)
 
 ## Problem Description
 
-The stable set problem (SSP) sometimes also referred to as maximum independent set problem (MISP) describes the challenge of finding
+The maximum independent set problem (MISP)--also often referred to as maximum stable set problem--describes the challenge of finding
 an independent set $I$ of a graph $G=(V,E)$ of maximum cardinality. $I$ is considered to be independent, if there does not exist an edge in $G$ between nodes of $I$.
 
 ## Related Works
@@ -50,3 +50,5 @@ large instances and showed a substantial computing speed-up.
 --->
 
 ## References
+* [Xiao, Mingyu & Nagamochi, Hiroshi "Exact Algorithms for Maximum Independent Set." In: Cai, L., Cheng, SW., Lam, TW. (eds) Algorithms and Computation. ISAAC 2013. Lecture Notes in Computer Science, vol 8283. Springer, Berlin, Heidelberg. (2013)](https://link.springer.com/chapter/10.1007/978-3-642-45030-3_31)
+* [Hoang, D.A., "On the Complexity of Distance-d Independent Set Reconfiguration." In: Lin, CC., Lin, B.M.T., Liotta, G. (eds) WALCOM: Algorithms and Computation. WALCOM 2023. Lecture Notes in Computer Science, vol 13973. (2023)](https://link.springer.com/chapter/10.1007/978-3-031-27051-2_22)

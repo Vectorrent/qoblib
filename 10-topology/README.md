@@ -1,8 +1,8 @@
-# Graph Golf (Order/Degree Problem)
+# Topology Design
 
 ## Problem Description
 
-see http://research.nii.ac.jp/graphgolf/
+This problem can also be referred to as Graph Golf or Order/Degree Problem--see http://research.nii.ac.jp/graphgolf/
 and https://research.nii.ac.jp/graphgolf/problem.html for a problem definition.
 
 These problems aim to determine the graph with the smallest diameter among all graphs with a given number of nodes and maximum degree. 

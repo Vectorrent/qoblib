@@ -1,19 +1,31 @@
-# QBench
+# Quantum Optimization Benchmarking Library - QOBLIB
 
 ## Description
-10 classes of challenging problems for classical digital computers
+With the aim of enabling fair, comparable, and meaningful benchmarks for quantum optimization methods, 
+we here present ten optimization problem classes that are difficult for
+existing classical algorithms and can (mostly) be linked to practically-relevant applications.
+While the individual properties of the problem classes  vary in terms of objective and variable type, coefficient ranges, and density, they all become
+challenging for established classical methods already at system sizes in the range of about 100
+to 10 000 decision variables.
+This repository holds problem instances of varying complexity, exemplary model descriptions, solution track records,
+and references or explicit functionality for checking solution feasibility.
+
+### Paper reference
+
+[Quantum Optimization Benchmark Library:
+The Intractable Decathlon](TBD)
 
 ## Problem classes
 
 - [01 Market Split                  ](01-marketsplit)   (multi-dimensional Subset-sum)
 - [02 LABS                          ](02-labs)          (Low Autocorrelation Binary Sequences)
 - [03 Minimum Birkhoff Decomposition](03-birkhoff)
-- [04 Steiner Tree Packing in Graphs](04-steiner)       (VLSI Design/Wire Routing)
+- [04 Steiner Tree Packing ](04-steiner)       (VLSI Design/Wire Routing)
 - [05 Sports Tournament Scheduling  ](05-sports)
 - [06 Portfolio Optimization        ](06-portfolio)     with multiple periods, transaction costs and short selling
-- [07 Stable Set                    ](07-stableset)     (Unweighted Maximum Independent Set (MIS))
+- [07 Maximum Independent Set       ](07-independentset)     (Unweighted Maximum Independent Set (MIS))
 - [08 Network Design                ](08-network)
-- [09 Routing of Vehicles           ](09-routing)       (VRP: TSP + Time Window + Knapsack)
+- [09 Vehicle Routing   ](09-routing)       (VRP: TSP + Time Window + Knapsack)
 - [10 Topology Design               ](10-topology)      (Graph Golf, Node-Degree-Diameter Problem)
 
 ## Structure
@@ -27,19 +39,18 @@ The content for each problem class is structured via the following sub-folders.
 - `models`      holds model descriptions for problem instances given in the `instances` folder.
 - `solutions`   holds solutions for problem instances given in the `instances` folder.
 
-## Authors and acknowledgment
+## Contributors and acknowledgment
 
-Many  people participated in putting together this collection
+This repository was put together as part of the Quantum Optimization Working Group effort initiated in July
+2023 by IBM Quantum and its partners.
 
-Thorsten Koch <koch@zib.de>
-Christa Zoufal <OUF@zurich.ibm.com>
-Stefan Wörner <WOR@zurich.ibm.com>
-David Van Bulck <david.vanbulck@ugent.be>
-Victor Valls <victor.valls@ibm.com>
-Chen Ying <matcheny@nus.edu.sg>
-Maximilian Schicker <schicker@zib.de>
-Fabian Rivetta <rivetta@zib.de>
-Paul Meinhold <meinhold@zib.de>
+Thorsten Koch <koch@zib.de>, David E. Bernal Neira, Ying Chen, Giorgio Cortiana,
+Daniel J. Egger, Raoul Heese, Narendra N. Hegade, Alejandro Gomez
+Cadavid, Rhea Huang, Toshinari Itoko, Thomas Kleinert, Pedro Maciel
+Xavier, Naeimeh Mohseni, Jhon A. Montanez-Barrera, Koji Nakano,
+Giacomo Nannicini, Corey O’Meara, Justin Pauckert, Manuel Proissl, Anurag
+Ramesh, Maximilian Schicker <schicker@zib.de>, Noriaki Shimada, Mitsuharu Takeori, Victor
+Valls, David Van Bulck, Stefan Woerner <WOR@zurich.ibm.com>, and Christa Zoufal <OUF@zurich.ibm.com>.
 
 ## License
 tbd
@@ -47,8 +58,8 @@ tbd
 ## Project status
 Status building up
 
-## Best-practice for metric reporting
-tbd
+## Best-practice for solution reporting
+Please refer to the [contribution guidelines](Contribute.md) for further information.
 
 ## Best-practice for hardware implementation 
 A collection of guidelines to run quantum optimization algorithms with Qiskit on hardware that is based on superconducting qubits can be found [here](https://github.com/qiskit-community/qopt-best-practices).
