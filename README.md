@@ -13,7 +13,7 @@ and references or explicit functionality for checking solution feasibility.
 ### Paper reference
 
 [Quantum Optimization Benchmark Library:
-The Intractable Decathlon](TBD)
+The Intractable Decathlon](https://arxiv.org/pdf/2504.03832)
 
 ## Problem classes
 
