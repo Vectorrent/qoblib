@@ -59,7 +59,7 @@ tbd
 Status building up
 
 ## Best-practice for solution reporting
-Please refer to the [contribution guidelines](Contribute.md) for further information.
+Please refer to the [contribution guidelines](CONTRIBUTING) for further information.
 
 ## Best-practice for hardware implementation 
 A collection of guidelines to run quantum optimization algorithms with Qiskit on hardware that is based on superconducting qubits can be found [here](https://github.com/qiskit-community/qopt-best-practices).
