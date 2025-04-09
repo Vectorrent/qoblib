@@ -1,9 +1,12 @@
 # How to contribute?
 
-If you would like to contribute to this benchmarking effort by submitting a solution
-to one of the provided instances, we kindly ask you to follow the guidelines described below.
 
-Each reported benchmark should include a information about the approached problem instance, the submitter(s), and the 
+If you would like to contribute to this benchmarking effort by submitting a solution
+to one of the provided instances, please send an e-mail to Thorsten Koch <koch@zib.de>, Christa Zoufal <OUF@zurich.ibm.com>,
+Stefan Wörner <WOR@zurich.ibm.com>, or Maximilian Schicker <schicker@zib.de>.
+<br>In this context, we kindly ask you to follow the guidelines described below.
+
+Each reported benchmark should include information about the approached problem instance, the submitter(s), and the 
 submission date. 
 Since not every detail can be given in a compact form, submissions ideally refer to a paper or a code repository with 
 further information, such as hyperparameters, additional hardware specifications, software versions, etc.
@@ -26,6 +29,7 @@ is encouraged to be described in a corresponding publication or reference.
 
 ## Benchmark Reporting Sheet
 
+We provide a [template](misc/submission_template.csv) for the metrics given below.
 
 - **Problem**: Identifier of the considered problem instance.
 - **Submitter**: Name(s) of the submitter(s) and affiliation(s).
