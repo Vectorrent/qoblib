@@ -35,7 +35,7 @@ We provide a [template](misc/submission_template.csv) for the metrics given belo
 - **Submitter**: Name(s) of the submitter(s) and affiliation(s).
 - **Date**: Date of submission.
 ---
-- **Reference**: Reference to a paper/repository with more details.
+- **Reference**: Reference to a paper/repository with more details (number CPUs, processor types, software versions, etc.).
 - ---
 - **Best Objective Value**: The best objective value found by the algorithm across all repetitions.
 - **Optimality Bound**: Lower bound (minimization) or upper bound (maximization) for the optimal objective value, if supported, otherwise, set to N/A.
