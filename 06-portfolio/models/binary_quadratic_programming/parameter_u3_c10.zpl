@@ -1,3 +1,16 @@
+# This file is part of QOBLIB - Quantum Optimization Benchmarking Library
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+# 
+#     http://www.apache.org/licenses/LICENSE-2.0
+# 
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
 #############################################################################
 # parameter_u3_c10.zpl
 # Only scenarios for a in {10, 50, 200, 499} are considered.
@@ -28,10 +41,10 @@ param t_end := t_beg + time_intervals - 1;
 param b_csh := cash / unit;
 
 # Reading the data sets (stock prices and covariance)
-set T               := { read stock_price as "<1n>" };
-set S               := { read stock_price as "<2s>" };
-param p[S*T]        := read stock_price as "<2s,1n> 3n";
-param cov[S*S*T]    := read stock_covariance as "<2s,3s,1n> 4n";
+set T               := { read stock_price as "<1n>" comment "#" };
+set S               := { read stock_price as "<2s>" comment "#" };
+param p[S*T]        := read stock_price as "<2s,1n> 3n" comment "#" ;
+param cov[S*S*T]    := read stock_covariance as "<2s,3s,1n> 4n" comment "#" ;
 
 # One unit is unit/p[s,t_beg] shares of stock s
 param ucnt[<s> in S] := unit / p[s,t_beg];

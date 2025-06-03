@@ -1,3 +1,12 @@
+# This file is part of QOBLIB - Quantum Optimization Benchmarking Library
+# Licensed under the Creative Commons Attribution 4.0 International License.
+# You may obtain a copy of the License at
+# 
+#     https://creativecommons.org/licenses/by/4.0/
+# 
+# You are free to share and adapt the material for any purpose, even commercially,
+# as long as you give appropriate credit and indicate if changes were made.
+
 13	120
    36   132    88   114   156   161   183   195    35    22   117    99   187   165   162   141    41    23   157     8    29    89   180   156    31    27   119    47   148   174   150   185   122     2    62   132   137    78    75    32    77   137   123    34   168   161   116   169    97   182    91    86    10   132    28    41     6     1    44    87    10   112   128   197   189   162   194    60   153     5   114    51   131   193   176    56   197    30    38    54   101    63    86   149    25    40   155   139   192   159   174    66    74    42    19   138    46   115   147    38    77   123   138   149    86   173    24   120    23    81    13   174    48   149   191    41   185    29   173   168  6185
     6   103   165    39    47   180   136   106   113   130   120   130   186   195   141   130   115   141    13    97    74    85   105    16     0    35    43   196   128   131   133    81   102    12    79   123    55   182    14   163   197    43   117   146   114    84    84    86    73    24   159   140    36    81   154     2     1   159    36   167   153    23   179    77    33    50    46    15    72   178    52    33   103    50     2    19    97   128    39   148   101    22    82    72   184   165   170   139   107   108    59    66    93    67   172    15   169   187   113    31    23    74   144    55     9    95   100   193    16    18   167    40    11   109   146    74   184   133    99    28  5645

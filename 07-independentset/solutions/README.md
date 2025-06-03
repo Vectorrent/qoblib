@@ -2,14 +2,14 @@
 
 ## Format
 
-We give the solutions to this problem in two different formats: 
+We give the solutions to this problem in two different formats:
 
 1. The standard GUROBI `.sol` format where each line contains the value of the corresponding variable and the objective value and model name is stated in the comments at the beginning of the file.
-For this problem, every variable corresponds to a node. 
-If the variable is set to $1$, the node is in the solution, otherwise, it is not. 
+   For this problem, every variable corresponds to a node.
+   If the variable is set to $1$, the node is in the solution, otherwise, it is not.
 
-2. A nodelist. 
-This format only contains the indices of the vertices that are in the solutions, i.e., the vertices for which the corresponding variabels in format 1 are set to $1$. 
+2. A nodelist.
+   This format only contains the indices of the vertices that are in the solutions, i.e., the vertices for which the corresponding variabels in format 1 are set to $1$.
 
 ## Results
 
@@ -20,8 +20,8 @@ This format only contains the indices of the vertices that are in the solutions,
 | brock400_1                     |         27\* |                          27 |                                                                                                           |
 | brock800_1                     |         23\* |                          23 |                                                                                                           |
 | C125-9                         |         34\* |                          34 |                                                                                                           |
-| C500.9                         |           57 |                          57 |                                                                                                           |
-| C4000.5                        |           18 |                          18 |                                                                                                           |
+| C500-9                         |           57 |                          57 |                                                                                                           |
+| C4000-5                        |           18 |                          18 |                                                                                                           |
 | chesapeake                     |         17\* |                          17 |                                                                                                           |
 | es60fst01                      |         60\* |                          60 |                                                                                                           |
 | es60fst02                      |         88\* |                          88 |                                                                                                           |

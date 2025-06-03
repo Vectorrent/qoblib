@@ -3,7 +3,7 @@
 ## Format Description
 
 Dataset with $n \times n$ (scaled) doubly stochastic matrices. Entries are
-non-negative and rows and columns sum to $s$. Each ```json``` file has 100
+non-negative and rows and columns sum to $s$. Each ```json``` file has 10
 objects with the entries:
   - **n**: ```Int``` with size of the (scaled) doubly stochastic matrix
   - **s:** ```Int``` with the scale of the doubly stochastic matrix   
